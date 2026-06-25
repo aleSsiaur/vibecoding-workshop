@@ -1,0 +1,2 @@
+# vibecoding-workshop
+practice
